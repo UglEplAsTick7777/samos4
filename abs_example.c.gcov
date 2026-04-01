@@ -1,0 +1,17 @@
+        -:    0:Source:abs_example.c
+        -:    0:Graph:abs_example.gcno
+        -:    0:Data:-
+        -:    0:Runs:0
+        -:    1:#include <stdio.h>
+        -:    2:int popa(int x);
+        -:    3:
+    #####:    4:int main() {
+    #####:    5:printf("%d", popa(14));
+        -:    6:}
+        -:    7:
+    #####:    8:int popa(int x) {
+    #####:    9:        if (x >= 0)
+    #####:   10:    return x;
+        -:   11:else
+    #####:   12:    return -x;
+        -:   13:}
